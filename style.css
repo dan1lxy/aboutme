@@ -204,3 +204,38 @@ footer {
 		justify-content: center;
 	}
 }
+
+.pet{
+	position: relative;
+	overflow: hidden;
+	border-color: rgba(124,92,255,.38);
+	background:
+		linear-gradient(110deg, rgba(124,92,255,.16), rgba(45,226,230,.06)),
+		rgba(255,255,255,.04);
+	padding: 18px;
+}
+
+.pet-content{
+	max-width: 680px;
+}
+
+.project-type{
+	display: inline-block;
+	margin-bottom: 8px;
+	color: var(--accent2);
+	font-size: 12px;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+
+.pet-title{
+	display: block;
+	font-size: 22px;
+	letter-spacing: 1px;
+}
+
+.pet p{
+	margin: 8px 0 12px;
+	color: var(--muted);
+	line-height: 1.6;
+}
