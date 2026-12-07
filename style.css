@@ -356,3 +356,14 @@ body {
         padding: 14px 20px;
     }
 }
+
+a {
+    color: #e8a75a;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
