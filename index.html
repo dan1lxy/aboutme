@@ -1,93 +1,128 @@
 <!DOCTYPE html>
-<html>
+<html lang="ru">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Тайтл</title>
-	<link rel=stylesheet href="style.css">
-	<script src="main.js"></script>
-	<base target="_blank">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Данил Асадуллаев — Game Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-	<main>
-		<div id="cnt">
-			<button onclick="go_contact()">Связаться со мной</button>
-		</div>
-		<div id="title">
-			<h1>Данил Асадуллаев</h1>
-			<h2>Software-Engineer</h2>
-		</div>
-		<div class="box">
-			<img src="data/me.jpg" alt="" id="avatar">
-			<div>
-				<p class="txt">
-					Разрабатываю backend для web-сервисов и приложений на Java. Умею проектировать надежную и масштабируемую архитектуру по принципам ООП, SOLID, ACID и т.д. Успешно реализую REST API архитектуру и MVP, MVC паттерны.<br>
-					Создаю лендинги, сайты и web-приложения на Svelte, VueJS.
-				</p>
-				<p>Стэк: </p>
-				<div class="enum">
-					<li class="erow">Java, Java EE</li>
-					<li class="erow">Spring, Spring Boot</li>
-					<li class="erow">Javascript, Typescript</li>
-					<li class="erow">Git</li>
-					<li class="erow">SQL, Hibernate</li>
-					<li class="erow">VueJS, Svelte</li>
-					<li class="erow">REST API, MVP, MVC, MVVM</li>
-				</div>
-			</div>
-		</div>
-		
-		<div>
-			<h1>Я вам подхожу</h1>
-			<p>если необходимо разработать web-сервис, сайт и другие решения для Вашего бизнеса с гарантируемой устойчивой работой и высокой производительностью.</p>
-		</div>
-		
-		<h1>Портфолио</h1>
-		<div id="prtf">
-			<div class="prrow pet">
-				<div class="pet-content">
-					<span class="project-type">Мой пэт-проект</span>
-					<strong class="pet-title">SPAWN</strong>
-					<p>
-						В команде создаём дизайн и разрабатываем ассеты для стримеров —
-						от визуальной идеи до готового решения. В отличие от
-						моих backend-проектов, SPAWN объединяет разработку
-						с дизайном и работой с контент-креаторами.
-					</p>
-					<a href="https://t.me/spawn_dsgn" target="_blank" rel="noopener noreferrer">
-						SPAWN в TG
-					</a>
-				</div>
-			</div>
-			<div class="prrow pet">
-				<div class="pet-content">
-					<span class="project-type">Мой пэт-проект</span>
-					<strong class="pet-title">StreamPack</strong>
-					<p>
-						Система, позволяющая создавать OBS виджеты в связке с популярными API сервсиов для стримеров. 
-					</p>
-					<a href="https://github.com/dan1lxy/streampack" target="_blank" rel="noopener noreferrer">
-						Github
-					</a>
-				</div>
-			</div>
-			
-			
-			<div class="prrow">Stack-машина и язык программирования, интерпретируемый Java.
-				<a href="https://github.com/dan1lxy/SimpleStackMachine">Github</a>
-			</div>
-			<div class="prrow">EasyRPC библиотека на Java. Лёгковесное и простое в использовании решение для RPC.
-				<a href="https://github.com/dan1lxy/EasyRPC">Github</a>
-			</div>
-		</div>
-		<div id="footer">
-			<h1>Контакты</h1>
-			<li><a rel="noopener noreferrer" href="https://github.com/dan1lxy">Github</a></li>
-			<li><a rel="noopener noreferrer" href="https://kwork.ru/user/dan1lxy">Kwork</a></li>
-			<li><a rel="noopener noreferrer" href="https://t.me/sttarVVay">Telegram</a></li>
-			<li><p class="clcopy" onclick="writeToUserBuff(email)">jononjon70@gmail.com</p></li>
-		</div>
-		<div style="height: 50vh;"></div>
-	</main>
+
+    <div class="container">
+        <!-- ШАПКА -->
+        <header class="hero">
+            <div class="hero-title-block">
+                <h1 class="name-line-1">Данил</h1>
+                <div class="name-line-2-wrapper">
+                    <div class="accent-line"></div>
+                    <h1 class="name-line-2">Асадуллаев</h1>
+                    <div class="role-wrapper">
+                        <span class="role">Game developer</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-desc reveal">
+                <p>Разрабатываю игры и приложения с 2023 года. Имею опыт командной разработки на Unreal Engine 5, веду фриланс-проекты и создаю собственные прототипы. Участвовал в успешном выпуске проекта на Steam, Google Play и App Store. Разрабатываю игровые механики и скрипты на Blueprints, а также создаю высоконагруженные системы на C++.</p>
+                <p class="quote">Ценю в играх интересные игровые механики, проработанные миры и хорошую оптимизацию.</p>
+            </div>
+        </header>
+
+        <!-- КОНТАКТЫ И ОБРАЗОВАНИЕ -->
+        <section class="grid-2col reveal">
+            <div class="col">
+                <h2 class="section-title">КОНТАКТЫ</h2>
+                <div class="contacts-wrap">
+                    <ul class="contacts-list">
+                        <li><a href="mailto:artdanil4@list.ru">artdanil4@list.ru</a></li>
+                        <li><a href="https://github.com/dan1lxy" target="_blank">github/ dan1lxy</a></li>
+                        <li><a href="https://kwork.ru/user/dan1lxy" target="_blank">kwork/ dan1lxy</a></li>
+                        <li><a href="https://t.me/sttarvvay" target="_blank">tg/ sttarvvay</a></li>
+                    </ul>
+                    <div class="qr-code">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://t.me/sttarvvay&color=ffffff&bgcolor=333f4f" alt="QR Code Telegram">
+                        <span>@STTARVVAY</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <h2 class="section-title">ОБРАЗОВАНИЕ</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2020-2024</div>
+                        <div class="timeline-content">
+                            <h3>МГОК</h3>
+                            <p>Дизайнер, преподаватель<br>СПО</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2026 - now</div>
+                        <div class="timeline-content">
+                            <h3>ТУ имени А. А. Леонова</h3>
+                            <p>Программная инженерия<br>Бакалавриат</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- НАВЫКИ -->
+        <section class="skills-section reveal">
+            <h2 class="section-title">НАВЫКИ</h2>
+            <div class="skills-grid">
+                <span>Unreal Engine 4-5</span>
+                <span>C/C++</span>
+                <span>Blueprints</span>
+                <span>AI</span>
+                <span>Python</span>
+                <span>C#</span>
+                <span>Datasmith</span>
+                <span>Git</span>
+                <span>CI/CD</span>
+                <span>Архитектура</span>
+                <span>CI/CD</span> <!-- В оригинале дублируется, оставил как есть -->
+                <span>Blender</span>
+                <span>Photoshop</span>
+                <span>Steamworks</span>
+                <span>EOS</span>
+            </div>
+        </section>
+
+        <!-- ПРОЕКТЫ -->
+        <section class="grid-2col bottom-section reveal">
+            <div class="col">
+                <h2 class="section-title">ИГРА</h2>
+                <div class="project-card">
+                    <div class="project-line"></div>
+                    <div class="project-content">
+                        <h3>BRESH - тактический шутер в мультивселенной.</h3>
+                        <p class="engine">Unreal engine 5</p>
+                        <p>Реализация всех игровых механик и оптимизация под мобильные платформы.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <h2 class="section-title">РЕТ-ПРОЕКТ</h2>
+                <div class="project-card">
+                    <div class="project-line"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <img src="spawn-logo.png" alt="Spawn Logo" class="project-logo">
+                            <div>
+                                <h3>SPAWN</h3>
+                                <p>Оформление стримов, создание фирменного стиля. Объединяет разработку с дизайном и работой с контент-креаторами.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
